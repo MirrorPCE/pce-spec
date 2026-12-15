@@ -1,31 +1,31 @@
 # PCE 接口规格（中文说明）
 
-> 副题：一个PCE需要操作系统提供什么
+> 副题：一个 PCE 需要操作系统提供什么
 
-> RFC v0.1 草案 · 欢迎提issue讨论 · Mirror Project · mirrorpce.com
+> RFC v0.1 草案 · 欢迎提 issue 讨论 · Mirror Project · [mirrorpce.com](https://mirrorpce.com)
 
-## PCE是什么
+## PCE 是什么
 
-**PCE——个人认知外骨骼（Personal Cognitive Exoskeleton）**：一个替你做事的AI，
+**PCE——个人认知外骨骼（Personal Cognitive Exoskeleton）**：一个替你做事的 AI，
 你的数据留在你自己的手机里，它对你的东西做过什么，你都看得到。
 
-**站位**：我们不是操作系统，也不是又一个Agent平台。PCE不与OS争位、
-不与Agent争位、不与云争位——它只站在用户身边。它与你已经在用的工具并肩工作。
+**站位**：我们不是操作系统，也不是又一个 Agent 平台。PCE 不与 OS 争位、
+不与 Agent 争位、不与云争位——它只站在用户身边。它与你已经在用的工具并肩工作。
 **强化一切，取代无物。** 判据只有一条：主权和记忆归用户。
 
 ## 六判据
 
-①用户拥有 ②能在手机上跑 ③记得你说过的话 ④看得见的隐私 ⑤跨生态中立
-⑥**跑在你已有的硬件上**——Android 12 或更新，你已有的手机。
+① 用户拥有 ② 能在手机上跑 ③ 记得你说过的话 ④ 看得见的隐私 ⑤ 跨生态中立
+⑥ **跑在你已有的硬件上**——Android 12 或更新，你已有的手机。
 
 ## 形态
 
-Android手机。
+Android 手机。
 
-## 镜-始（Mirror-Origin，代号·卡瓦格博）
+## 关联仓库与三层授权边界
 
-参考实现**镜-始**：源码公开的Android应用，个人免费使用，商用须经我们同意，开发中。
-卡瓦格博是梅里雪山无人可登顶的神山，我们以此名致敬——
-一位守护者，**只为渡你入AI新时代**。
+- **极窄接口契约（`MirrorPCE/router-api`）**：公开 `MirrorRouter` / `MirrorPilot` 接口、3 份 JSON Schema、安全分级规范与 `FallbackRouter` / `FallbackPilot` 兜底实现，单独采用 **Apache License 2.0**（确保接口透明、不锁死生态）。
+- **参考实现 · 镜-始（Mirror Origin，代号·卡瓦格博）**：源码公开的 Android 应用，个人免费使用，商用须经书面同意（`PolyForm Noncommercial 1.0.0` + 补充说明，商用联系 `contact@mirrorpce.com`）。卡瓦格博是梅里雪山无人可登顶的神山，我们以此名致敬——一位守护者，**只为渡你入 AI 新时代**。
+- **配套闭源双引擎（`Mirror-Router` + `Mirror-Pilot`）**：由 **JadeAurum（玉可金）** 独立持有并永久闭源，已授权官方 **镜·始** 配套沿用，不对外发放免费二进制 SDK。
 
-详细规格见 SPEC.md（英文）。规格文本许可（CC BY-NC 4.0，非商用）见 LICENSE.md。
+详细规格见 [SPEC.md](SPEC.md)（英文）。规格文本许可（CC BY-NC 4.0，非商用）见 [LICENSE.md](LICENSE.md)。

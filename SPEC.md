@@ -22,8 +22,10 @@ asked for, the app may look at the current screen; off by default;
 nothing is kept.
 
 ### 2.2 Action Injection
-Acts only from a fixed list, on the user's request; money, sending and
-deleting stop at the last step for the user to press.
+Acts only from a fixed list, on the user's request; money, deleting, password/OTP gates, and privacy
+consent dialogs stop at the last step for the user to press;
+outbound sending restates recipient and draft for explicit confirmation
+before dispatch.
 Must be user-initiated and user-visible — a PCE acts *for* the user,
 never behind the user's back.
 

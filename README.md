@@ -2,7 +2,7 @@
 
 > *What a PCE needs from the operating system*
 
-> **RFC v0.1 (draft)** — Request for Comments. Issues welcome.
+> **RFC v0.1 (draft)** — Request for Comments. Issues welcome.  
 > Mirror Project · [mirrorpce.com](https://mirrorpce.com)
 
 ## What is a PCE?
@@ -40,19 +40,18 @@ See [SPEC.md](SPEC.md).
 
 It is published as an open RFC. Open an issue to comment on any section.
 
-## Mirror-Origin (codename *Kawagebo*)
+## Related Repositories & Three-Layer Licensing
 
-A reference implementation — **Mirror-Origin / 镜-始** — a source-available
-Android app, in development.
-*Kawagebo* is the sacred peak of the Meili range that no one may summit;
-we borrow the name in tribute — a guardian that exists
-**only to carry you across into the AI era**（只为渡你入AI新时代）.
+- **Interface Contract (`MirrorPCE/router-api`)**: Narrow Kotlin interfaces (`MirrorRouter`, `MirrorPilot`), JSON Schemas (`https://mirrorpce.com/schemas/`), safety tiers, and `FallbackRouter` / `FallbackPilot` — licensed under **Apache License 2.0**.
+- **Reference Implementation — Mirror Origin (`镜·始`, codename *Kawagebo*)**: Source-available Android app (`Android 12+`), in stabilization under **PolyForm Noncommercial 1.0.0** + Additional Permission (free for personal use; commercial use requires written permission from `contact@mirrorpce.com`).
+  *Kawagebo* is the sacred peak of the Meili range that no one may summit; we borrow the name in tribute — a guardian that exists **only to carry you across into the AI era**（只为渡你入AI新时代）.
+- **Closed-Source Companion Dual Engines (`Mirror-Router` + `Mirror-Pilot`)**: Owned and maintained by **JadeAurum (玉可金)** as permanently closed-source proprietary engines authorized for official Mirror Origin releases (no standalone free binary SDK distribution).
 
 ## License
 
-Specification text: see [LICENSE.md](LICENSE.md).
-Reference implementation: source available, free for personal use.
-Commercial use requires our permission.
+- Specification text (this repository): **CC BY-NC 4.0** — see [LICENSE.md](LICENSE.md).
+- Narrow interface contract: **Apache License 2.0** — see `MirrorPCE/router-api`.
+- Reference implementation: **PolyForm Noncommercial 1.0.0** + Additional Permission.
 
 ---
-*Mirror Project · mirrorpce.com · 2026*
+*Mirror Project · [mirrorpce.com](https://mirrorpce.com) · 2026*
