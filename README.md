@@ -36,21 +36,21 @@ Android phone.
 ## What this repository is
 
 This spec defines **what a personal AI needs from the phone**.
-See [SPEC.md](SPEC.md).
+See [SPEC.md](SPEC.md) and the Conversational Surfing (`ChatSurf`) & `Mirror-Sash` safety specification ([CHATSURF_AND_SASH_SPEC_v1_0.md](CHATSURF_AND_SASH_SPEC_v1_0.md) / [中文版](CHATSURF_AND_SASH_SPEC_v1_0.zh-CN.md)).
 
 It is published as an open RFC. Open an issue to comment on any section.
 
 ## Related Repositories & Three-Layer Licensing
 
-- **Interface Contract (`MirrorPCE/router-api`)**: Narrow Kotlin interfaces (`MirrorRouter`, `MirrorPilot`), JSON Schemas (`https://mirrorpce.com/schemas/`), safety tiers, and `FallbackRouter` / `FallbackPilot` — licensed under **Apache License 2.0**.
-- **Reference Implementation — Mirror Origin (`镜·始`, codename *Kawagebo*)**: Source-available Android app (`Android 12+`), in stabilization under **PolyForm Noncommercial 1.0.0** + Additional Permission (free for personal use; commercial use requires written permission from `contact@mirrorpce.com`).
+- **Interface Contracts (`MirrorPCE/router-api` & `MirrorPCE/Mirror-Sash`)**: Narrow Kotlin interfaces (`MirrorRouter`, `MirrorPilot`, `MirrorSashController`), JSON Schemas (`https://mirrorpce.com/schemas/`), safety tiers, `ChatSurf` in-place blindfold invariants, and fallback stubs (`FallbackRouter`, `FallbackPilot`, `SystemBrowserFallbackSashController`) — licensed under **Apache License 2.0**.
+- **Reference Implementation — Mirror Origin (`镜·始`, codename *Kawagebo*)**: Source-available Android app (`Android 12+`), in stabilization under **PolyForm Noncommercial 1.0.0** + Additional Permission (free for personal use; commercial use requires written permission from `contact@mirrorpce.com`; user data export format specs under **CC BY 4.0**).
   *Kawagebo* is the sacred peak of the Meili range that no one may summit; we borrow the name in tribute — a guardian that exists **only to carry you across into the AI era**（只为渡你入AI新时代）.
-- **Closed-Source Companion Dual Engines (`Mirror-Router` + `Mirror-Pilot`)**: Owned and maintained by **JadeAurum (玉可金)** as permanently closed-source proprietary engines authorized for official Mirror Origin releases (no standalone free binary SDK distribution).
+- **Closed-Source Companion Engines (`Mirror-Router`, `Mirror-Pilot` & `Mirror-Sash`)**: Owned and maintained by **JadeAurum (玉可金)** as permanently closed-source proprietary engines authorized for official Mirror Origin releases (no standalone free binary SDK distribution).
 
 ## License
 
-- Specification text (this repository): **CC BY-NC 4.0** — see [LICENSE.md](LICENSE.md).
-- Narrow interface contract: **Apache License 2.0** — see `MirrorPCE/router-api`.
+- Architecture specification text (this repository): **CC BY-NC 4.0** — see [LICENSE.md](LICENSE.md). (User data export format definitions are licensed under **CC BY 4.0** so commercial and open-source tools can freely build importers.)
+- Narrow interface contracts: **Apache License 2.0** — see [`MirrorPCE/router-api`](https://github.com/MirrorPCE/router-api) and [`MirrorPCE/Mirror-Sash`](https://github.com/MirrorPCE/Mirror-Sash).
 - Reference implementation: **PolyForm Noncommercial 1.0.0** + Additional Permission.
 
 ---

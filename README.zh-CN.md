@@ -24,8 +24,8 @@ Android 手机。
 
 ## 关联仓库与三层授权边界
 
-- **极窄接口契约（`MirrorPCE/router-api`）**：公开 `MirrorRouter` / `MirrorPilot` 接口、3 份 JSON Schema、安全分级规范与 `FallbackRouter` / `FallbackPilot` 兜底实现，单独采用 **Apache License 2.0**（确保接口透明、不锁死生态）。
-- **参考实现 · 镜-始（Mirror Origin，代号·卡瓦格博）**：源码公开的 Android 应用，个人免费使用，商用须经书面同意（`PolyForm Noncommercial 1.0.0` + 补充说明，商用联系 `contact@mirrorpce.com`）。卡瓦格博是梅里雪山无人可登顶的神山，我们以此名致敬——一位守护者，**只为渡你入 AI 新时代**。
-- **配套闭源双引擎（`Mirror-Router` + `Mirror-Pilot`）**：由 **JadeAurum（玉可金）** 独立持有并永久闭源，已授权官方 **镜·始** 配套沿用，不对外发放免费二进制 SDK。
+- **极窄接口契约（[`MirrorPCE/router-api`](https://github.com/MirrorPCE/router-api) 与 [`MirrorPCE/Mirror-Sash`](https://github.com/MirrorPCE/Mirror-Sash)）**：公开 `MirrorRouter` / `MirrorPilot` / `MirrorSashController` 接口、4 份 JSON Schema、安全分级与 `ChatSurf` 原地闭眼防截屏不变量，以及开源兜底实现，单独采用 **Apache License 2.0**（确保接口透明、不锁死生态）。
+- **参考实现 · 镜·始（Mirror Origin，代号·卡瓦格博）**：源码公开的 Android 应用，个人免费使用，商用须经书面同意（`PolyForm Noncommercial 1.0.0` + 补充说明，商用联系 `contact@mirrorpce.com`；用户记忆与数据导出格式规范采用 **`CC BY 4.0`**，不限第三方软件兼容导入）。卡瓦格博是梅里雪山无人可登顶的神山，我们以此名致敬——一位守护者，**只为渡你入 AI 新时代**。
+- **配套闭源三核引擎（`Mirror-Router` + `Mirror-Pilot` + `Mirror-Sash`）**：由 **JadeAurum（玉可金）** 独立持有并永久闭源，已授权官方 **镜·始** 配套沿用，不对外发放免费二进制 SDK。
 
-详细规格见 [SPEC.md](SPEC.md)（英文）。规格文本许可（CC BY-NC 4.0，非商用）见 [LICENSE.md](LICENSE.md)。
+详细规格见 [SPEC.md](SPEC.md)（英文）及对话式上网与推窗安全规格 [CHATSURF_AND_SASH_SPEC_v1_0.zh-CN.md](CHATSURF_AND_SASH_SPEC_v1_0.zh-CN.md)（[English](CHATSURF_AND_SASH_SPEC_v1_0.md)）。架构规格文本许可（CC BY-NC 4.0，非商用）见 [LICENSE.md](LICENSE.md)。
